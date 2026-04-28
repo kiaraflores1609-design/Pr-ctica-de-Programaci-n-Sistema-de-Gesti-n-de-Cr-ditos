@@ -1,0 +1,26 @@
+internal class Program
+{
+    private static void SumarCredito(ref decimal saldo, decimal monto)
+    {
+        saldo += monto;
+    }
+    private static void MostrarInformacion(string nombre, decimal SaldoDeCredito = 0)
+    {
+        Console.WriteLine("nombre: " + nombre);
+        Console.WriteLine("Saldo de credito: " + SaldoDeCredito);
+
+    }
+    static void Main(string[] args)
+    {
+        int id;
+        string nombre;
+        decimal SaldoDeCredito = 0;
+        Console.WriteLine("--- Gestión de Créditos: Modo Estructurado ---");
+        nombre = "Cliente temporal";
+        SumarCredito(ref SaldoDeCredito, 100);
+        MostrarInformacion(nombre, SaldoDeCredito);
+        SumarCredito(ref SaldoDeCredito, 500);
+        MostrarInformacion(nombre, SaldoDeCredito);
+        Console.ReadKey();
+    }
+}
